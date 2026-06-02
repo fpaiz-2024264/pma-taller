@@ -1,0 +1,417 @@
+[2026-06-01 22:29:27 INF] Checking database connection... {"SourceContext":"Program"}
+[2026-06-01 22:29:33 ERR] An error occurred while initializing the database {"SourceContext":"Program"}
+Npgsql.NpgsqlException (0x80004005): Failed to connect to 127.0.0.1:5433
+ ---> System.Net.Sockets.SocketException (10061): No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at Npgsql.TaskTimeoutAndCancellation.ExecuteAsync(Func`2 getTaskFunc, NpgsqlTimeout timeout, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.ConnectAsync(NpgsqlTimeout timeout, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.ConnectAsync(NpgsqlTimeout timeout, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.RawOpen(SslMode sslMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.<Open>g__OpenCore|214_1(NpgsqlConnector conn, SslMode sslMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.<Open>g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlDatabaseCreator.Exists(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlDatabaseCreator.Exists(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabaseCreator.EnsureCreatedAsync(CancellationToken cancellationToken)
+   at Program.<Main>$(String[] args) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Api\Program.cs:line 148
+[2026-06-01 22:31:03 INF] Checking database connection... {"SourceContext":"Program"}
+[2026-06-01 22:31:08 ERR] An error occurred while initializing the database {"SourceContext":"Program"}
+Npgsql.NpgsqlException (0x80004005): Failed to connect to 127.0.0.1:5433
+ ---> System.Net.Sockets.SocketException (10061): No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at Npgsql.TaskTimeoutAndCancellation.ExecuteAsync(Func`2 getTaskFunc, NpgsqlTimeout timeout, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.ConnectAsync(NpgsqlTimeout timeout, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.ConnectAsync(NpgsqlTimeout timeout, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.RawOpen(SslMode sslMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.<Open>g__OpenCore|214_1(NpgsqlConnector conn, SslMode sslMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.<Open>g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlDatabaseCreator.Exists(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlDatabaseCreator.Exists(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabaseCreator.EnsureCreatedAsync(CancellationToken cancellationToken)
+   at Program.<Main>$(String[] args) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Api\Program.cs:line 148
+[2026-06-01 22:31:55 INF] Checking database connection... {"SourceContext":"Program"}
+[2026-06-01 22:32:00 ERR] An error occurred while initializing the database {"SourceContext":"Program"}
+Npgsql.NpgsqlException (0x80004005): Failed to connect to 127.0.0.1:5433
+ ---> System.Net.Sockets.SocketException (10061): No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión.
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+   at System.Net.Sockets.Socket.<ConnectAsync>g__WaitForConnectWithCancellation|285_0(AwaitableSocketAsyncEventArgs saea, ValueTask connectTask, CancellationToken cancellationToken)
+   at Npgsql.TaskTimeoutAndCancellation.ExecuteAsync(Func`2 getTaskFunc, NpgsqlTimeout timeout, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.ConnectAsync(NpgsqlTimeout timeout, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.ConnectAsync(NpgsqlTimeout timeout, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.RawOpen(SslMode sslMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.<Open>g__OpenCore|214_1(NpgsqlConnector conn, SslMode sslMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.<Open>g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlDatabaseCreator.Exists(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlDatabaseCreator.Exists(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabaseCreator.EnsureCreatedAsync(CancellationToken cancellationToken)
+   at Program.<Main>$(String[] args) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Api\Program.cs:line 148
+[2026-06-01 22:33:16 INF] Checking database connection... {"SourceContext":"Program"}
+[2026-06-01 22:33:17 ERR] An error occurred while initializing the database {"SourceContext":"Program"}
+Npgsql.PostgresException (0x80004005): 28P01: password authentication failed for user "postgres"
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.Internal.NpgsqlConnector.AuthenticateSASL(List`1 mechanisms, String username, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.Authenticate(String username, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.<Open>g__OpenCore|214_1(NpgsqlConnector conn, SslMode sslMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.<Open>g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlDatabaseCreator.Exists(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlDatabaseCreator.Exists(Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabaseCreator.EnsureCreatedAsync(CancellationToken cancellationToken)
+   at Program.<Main>$(String[] args) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Api\Program.cs:line 148
+  Exception data:
+    Severity: FATAL
+    SqlState: 28P01
+    MessageText: password authentication failed for user "postgres"
+    File: auth.c
+    Line: 331
+    Routine: auth_failed
+[2026-06-01 22:42:09 INF] Checking database connection... {"SourceContext":"Program"}
+[2026-06-01 22:42:10 INF] Database ready. Running seed data... {"SourceContext":"Program"}
+[2026-06-01 22:42:11 INF] Database initialization completed successfully {"SourceContext":"Program"}
+[2026-06-01 22:42:11 ERR] An exception occurred while trying to decrypt the element. {"EventId":{"Id":43,"Name":"ExceptionOccurredTryingToDecryptElement"},"SourceContext":"Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor"}
+System.Security.Cryptography.CryptographicException: Error occurred during a cryptographic operation.
+   at Microsoft.AspNetCore.DataProtection.Cng.DpapiSecretSerializerHelper.UnprotectWithDpapiCore(Byte* pbProtectedData, UInt32 cbProtectedData, Byte* pbOptionalEntropy, UInt32 cbOptionalEntropy)
+   at Microsoft.AspNetCore.DataProtection.Cng.DpapiSecretSerializerHelper.UnprotectWithDpapi(Byte[] protectedSecret)
+   at Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor.Decrypt(XElement encryptedElement)
+[2026-06-01 22:42:11 ERR] An exception occurred while processing the key element '<key id="69d14fc1-3235-415b-b362-35cb9fcc109b" version="1" />'. {"EventId":{"Id":24,"Name":"ExceptionOccurredWhileProcessingTheKeyElement"},"SourceContext":"Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager"}
+System.Security.Cryptography.CryptographicException: Error occurred during a cryptographic operation.
+   at Microsoft.AspNetCore.DataProtection.Cng.DpapiSecretSerializerHelper.UnprotectWithDpapiCore(Byte* pbProtectedData, UInt32 cbProtectedData, Byte* pbOptionalEntropy, UInt32 cbOptionalEntropy)
+   at Microsoft.AspNetCore.DataProtection.Cng.DpapiSecretSerializerHelper.UnprotectWithDpapi(Byte[] protectedSecret)
+   at Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor.Decrypt(XElement encryptedElement)
+   at Microsoft.AspNetCore.DataProtection.XmlEncryption.XmlEncryptionExtensions.DecryptElement(XElement element, IActivator activator)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager.Microsoft.AspNetCore.DataProtection.KeyManagement.Internal.IInternalXmlKeyManager.DeserializeDescriptorFromKeyElement(XElement keyElement)
+[2026-06-01 22:42:11 WRN] Key {69d14fc1-3235-415b-b362-35cb9fcc109b} is ineligible to be the default key because its CreateEncryptor method failed. {"EventId":{"Id":12,"Name":"KeyIsIneligibleToBeTheDefaultKeyBecauseItsMethodFailed"},"SourceContext":"Microsoft.AspNetCore.DataProtection.KeyManagement.DefaultKeyResolver"}
+System.Security.Cryptography.CryptographicException: Error occurred during a cryptographic operation.
+   at Microsoft.AspNetCore.DataProtection.Cng.DpapiSecretSerializerHelper.UnprotectWithDpapiCore(Byte* pbProtectedData, UInt32 cbProtectedData, Byte* pbOptionalEntropy, UInt32 cbOptionalEntropy)
+   at Microsoft.AspNetCore.DataProtection.Cng.DpapiSecretSerializerHelper.UnprotectWithDpapi(Byte[] protectedSecret)
+   at Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor.Decrypt(XElement encryptedElement)
+   at Microsoft.AspNetCore.DataProtection.XmlEncryption.XmlEncryptionExtensions.DecryptElement(XElement element, IActivator activator)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager.Microsoft.AspNetCore.DataProtection.KeyManagement.Internal.IInternalXmlKeyManager.DeserializeDescriptorFromKeyElement(XElement keyElement)
+   at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+   at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+   at System.Lazy`1.CreateValue()
+   at Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.CngGcmAuthenticatedEncryptorFactory.CreateEncryptorInstance(IKey key)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyBase.CreateEncryptor()
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.DefaultKeyResolver.CanCreateAuthenticatedEncryptor(IKey key)
+[2026-06-01 22:42:11 WRN] Key {69d14fc1-3235-415b-b362-35cb9fcc109b} is ineligible to be the default key because its CreateEncryptor method failed. {"EventId":{"Id":12,"Name":"KeyIsIneligibleToBeTheDefaultKeyBecauseItsMethodFailed"},"SourceContext":"Microsoft.AspNetCore.DataProtection.KeyManagement.DefaultKeyResolver"}
+System.Security.Cryptography.CryptographicException: Error occurred during a cryptographic operation.
+   at Microsoft.AspNetCore.DataProtection.Cng.DpapiSecretSerializerHelper.UnprotectWithDpapiCore(Byte* pbProtectedData, UInt32 cbProtectedData, Byte* pbOptionalEntropy, UInt32 cbOptionalEntropy)
+   at Microsoft.AspNetCore.DataProtection.Cng.DpapiSecretSerializerHelper.UnprotectWithDpapi(Byte[] protectedSecret)
+   at Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor.Decrypt(XElement encryptedElement)
+   at Microsoft.AspNetCore.DataProtection.XmlEncryption.XmlEncryptionExtensions.DecryptElement(XElement element, IActivator activator)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager.Microsoft.AspNetCore.DataProtection.KeyManagement.Internal.IInternalXmlKeyManager.DeserializeDescriptorFromKeyElement(XElement keyElement)
+   at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+--- End of stack trace from previous location ---
+   at System.Lazy`1.CreateValue()
+   at Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.CngGcmAuthenticatedEncryptorFactory.CreateEncryptorInstance(IKey key)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyBase.CreateEncryptor()
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.DefaultKeyResolver.CanCreateAuthenticatedEncryptor(IKey key)
+[2026-06-01 22:42:11 ERR] An exception occurred while trying to decrypt the element. {"EventId":{"Id":43,"Name":"ExceptionOccurredTryingToDecryptElement"},"SourceContext":"Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor"}
+System.Security.Cryptography.CryptographicException: Error occurred during a cryptographic operation.
+   at Microsoft.AspNetCore.DataProtection.Cng.DpapiSecretSerializerHelper.UnprotectWithDpapiCore(Byte* pbProtectedData, UInt32 cbProtectedData, Byte* pbOptionalEntropy, UInt32 cbOptionalEntropy)
+   at Microsoft.AspNetCore.DataProtection.Cng.DpapiSecretSerializerHelper.UnprotectWithDpapi(Byte[] protectedSecret)
+   at Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor.Decrypt(XElement encryptedElement)
+[2026-06-01 22:42:11 ERR] An exception occurred while processing the key element '<key id="093d04ea-b93e-463c-9aa8-b4e5e81d554a" version="1" />'. {"EventId":{"Id":24,"Name":"ExceptionOccurredWhileProcessingTheKeyElement"},"SourceContext":"Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager"}
+System.Security.Cryptography.CryptographicException: Error occurred during a cryptographic operation.
+   at Microsoft.AspNetCore.DataProtection.Cng.DpapiSecretSerializerHelper.UnprotectWithDpapiCore(Byte* pbProtectedData, UInt32 cbProtectedData, Byte* pbOptionalEntropy, UInt32 cbOptionalEntropy)
+   at Microsoft.AspNetCore.DataProtection.Cng.DpapiSecretSerializerHelper.UnprotectWithDpapi(Byte[] protectedSecret)
+   at Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor.Decrypt(XElement encryptedElement)
+   at Microsoft.AspNetCore.DataProtection.XmlEncryption.XmlEncryptionExtensions.DecryptElement(XElement element, IActivator activator)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager.Microsoft.AspNetCore.DataProtection.KeyManagement.Internal.IInternalXmlKeyManager.DeserializeDescriptorFromKeyElement(XElement keyElement)
+[2026-06-01 22:42:11 WRN] Key {093d04ea-b93e-463c-9aa8-b4e5e81d554a} is ineligible to be the default key because its CreateEncryptor method failed. {"EventId":{"Id":12,"Name":"KeyIsIneligibleToBeTheDefaultKeyBecauseItsMethodFailed"},"SourceContext":"Microsoft.AspNetCore.DataProtection.KeyManagement.DefaultKeyResolver"}
+System.Security.Cryptography.CryptographicException: Error occurred during a cryptographic operation.
+   at Microsoft.AspNetCore.DataProtection.Cng.DpapiSecretSerializerHelper.UnprotectWithDpapiCore(Byte* pbProtectedData, UInt32 cbProtectedData, Byte* pbOptionalEntropy, UInt32 cbOptionalEntropy)
+   at Microsoft.AspNetCore.DataProtection.Cng.DpapiSecretSerializerHelper.UnprotectWithDpapi(Byte[] protectedSecret)
+   at Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor.Decrypt(XElement encryptedElement)
+   at Microsoft.AspNetCore.DataProtection.XmlEncryption.XmlEncryptionExtensions.DecryptElement(XElement element, IActivator activator)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager.Microsoft.AspNetCore.DataProtection.KeyManagement.Internal.IInternalXmlKeyManager.DeserializeDescriptorFromKeyElement(XElement keyElement)
+   at System.Lazy`1.ViaFactory(LazyThreadSafetyMode mode)
+   at System.Lazy`1.ExecutionAndPublication(LazyHelper executionAndPublication, Boolean useDefaultConstructor)
+   at System.Lazy`1.CreateValue()
+   at Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.CngGcmAuthenticatedEncryptorFactory.CreateEncryptorInstance(IKey key)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyBase.CreateEncryptor()
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.DefaultKeyResolver.CanCreateAuthenticatedEncryptor(IKey key)
+[2026-06-01 22:42:11 INF] AuthService API is running at http://localhost:5156. Health endpoint: http://localhost:5156/health {"SourceContext":"Program"}
+[2026-06-01 22:43:04 INF] HTTP OPTIONS /api/v1/auth/login responded 204 in 5.6277 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0C5NFF16A:00000001","ConnectionId":"0HNM0C5NFF16A"}
+[2026-06-01 22:43:08 WRN] Failed login attempt {"EventId":{"Id":1003,"Name":"LogFailedLoginAttempt"},"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"bebe0feb-6795-4783-99d2-c0ef482e09cb","ActionName":"AuthService.Api.Controllers.AuthController.Login (AuthService.Api)","RequestId":"0HNM0C5NFF16A:00000002","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNM0C5NFF16A"}
+[2026-06-01 22:43:08 ERR] An unhandled exception occurred {"SourceContext":"AuthService.Api.Middlewares.GlobalExceptionMiddleware","RequestId":"0HNM0C5NFF16A:00000002","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNM0C5NFF16A"}
+System.UnauthorizedAccessException: Invalid credentials
+   at AuthService.Application.Services.AuthService.LoginAsync(LoginDto loginDto) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Application\Services\AuthService.cs:line 179
+   at AuthService.Api.Controllers.AuthController.Login(LoginDto loginDto) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Api\Controllers\AuthController.cs:line 118
+   at lambda_method23(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at AuthService.Api.Middlewares.GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Api\Middlewares\GlobalExceptionMiddleware.cs:line 18
+[2026-06-01 22:43:08 INF] HTTP POST /api/v1/auth/login responded 401 in 4280.9250 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0C5NFF16A:00000002","ConnectionId":"0HNM0C5NFF16A"}
+[2026-06-01 22:43:10 WRN] Failed login attempt {"EventId":{"Id":1003,"Name":"LogFailedLoginAttempt"},"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"bebe0feb-6795-4783-99d2-c0ef482e09cb","ActionName":"AuthService.Api.Controllers.AuthController.Login (AuthService.Api)","RequestId":"0HNM0C5NFF16A:00000003","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNM0C5NFF16A"}
+[2026-06-01 22:43:10 ERR] An unhandled exception occurred {"SourceContext":"AuthService.Api.Middlewares.GlobalExceptionMiddleware","RequestId":"0HNM0C5NFF16A:00000003","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNM0C5NFF16A"}
+System.UnauthorizedAccessException: Invalid credentials
+   at AuthService.Application.Services.AuthService.LoginAsync(LoginDto loginDto) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Application\Services\AuthService.cs:line 179
+   at AuthService.Api.Controllers.AuthController.Login(LoginDto loginDto) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Api\Controllers\AuthController.cs:line 118
+   at lambda_method23(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at AuthService.Api.Middlewares.GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Api\Middlewares\GlobalExceptionMiddleware.cs:line 18
+[2026-06-01 22:43:10 INF] HTTP POST /api/v1/auth/login responded 401 in 92.5046 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0C5NFF16A:00000003","ConnectionId":"0HNM0C5NFF16A"}
+[2026-06-01 22:47:11 INF] HTTP OPTIONS /api/v1/auth/forgot-password responded 204 in 0.2707 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0C5NFF16B:00000001","ConnectionId":"0HNM0C5NFF16B"}
+[2026-06-01 22:47:11 INF] HTTP POST /api/v1/auth/forgot-password responded 200 in 66.2108 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0C5NFF16B:00000002","ConnectionId":"0HNM0C5NFF16B"}
+[2026-06-01 22:48:21 INF] HTTP POST /api/v1/auth/forgot-password responded 200 in 8.3555 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0C5NFF16B:00000003","ConnectionId":"0HNM0C5NFF16B"}
+[2026-06-01 22:49:00 INF] Checking database connection... {"SourceContext":"Program"}
+[2026-06-01 22:49:02 INF] Database ready. Running seed data... {"SourceContext":"Program"}
+[2026-06-01 22:49:02 INF] Database initialization completed successfully {"SourceContext":"Program"}
+[2026-06-01 22:49:02 INF] AuthService API is running at http://localhost:5156. Health endpoint: http://localhost:5156/health {"SourceContext":"Program"}
+[2026-06-01 22:53:42 INF] HTTP OPTIONS /api/v1/auth/login responded 204 in 7.0046 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAE:00000001","ConnectionId":"0HNM0CBLM7SAE"}
+[2026-06-01 22:53:43 INF] User login succeeded {"EventId":{"Id":1002,"Name":"LogUserLoggedIn"},"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"e91a5a68-41fd-4e5d-8e90-bc20dfc613ec","ActionName":"AuthService.Api.Controllers.AuthController.Login (AuthService.Api)","RequestId":"0HNM0CBLM7SAE:00000002","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNM0CBLM7SAE"}
+[2026-06-01 22:53:43 INF] HTTP POST /api/v1/auth/login responded 200 in 1392.5687 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAE:00000002","ConnectionId":"0HNM0CBLM7SAE"}
+[2026-06-01 23:06:03 INF] HTTP OPTIONS /api/v1/auth/login responded 204 in 0.8582 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAF:00000001","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:06:04 INF] User login succeeded {"EventId":{"Id":1002,"Name":"LogUserLoggedIn"},"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"e91a5a68-41fd-4e5d-8e90-bc20dfc613ec","ActionName":"AuthService.Api.Controllers.AuthController.Login (AuthService.Api)","RequestId":"0HNM0CBLM7SAF:00000002","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:06:04 INF] HTTP POST /api/v1/auth/login responded 200 in 582.6973 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAF:00000002","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:07:25 INF] User login succeeded {"EventId":{"Id":1002,"Name":"LogUserLoggedIn"},"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"e91a5a68-41fd-4e5d-8e90-bc20dfc613ec","ActionName":"AuthService.Api.Controllers.AuthController.Login (AuthService.Api)","RequestId":"0HNM0CBLM7SAF:00000003","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:07:25 INF] HTTP POST /api/v1/auth/login responded 200 in 321.0262 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAF:00000003","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:08:13 INF] HTTP OPTIONS /api/v1/auth/users responded 204 in 0.2677 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAF:00000004","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:08:13 INF] HTTP GET /api/v1/auth/users responded 200 in 157.8867 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAF:00000005","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:08:44 INF] HTTP OPTIONS /api/v1/auth/register responded 204 in 0.1122 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAF:00000006","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:08:45 INF] User fpaiz registered successfully {"EventId":{"Id":1001,"Name":"LogUserRegistered"},"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"7f77913b-69ff-44aa-8adf-d83bbe509d75","ActionName":"AuthService.Api.Controllers.AuthController.Register (AuthService.Api)","RequestId":"0HNM0CBLM7SAF:00000007","RequestPath":"/api/v1/auth/register","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:08:45 INF] HTTP POST /api/v1/auth/register responded 201 in 294.4597 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAF:00000007","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:08:45 INF] HTTP GET /api/v1/auth/users responded 200 in 14.1036 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAF:00000008","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:08:48 INF] Email sent successfully {"SourceContext":"AuthService.Application.Services.EmailService","ActionId":"7f77913b-69ff-44aa-8adf-d83bbe509d75","ActionName":"AuthService.Api.Controllers.AuthController.Register (AuthService.Api)","RequestId":"0HNM0CBLM7SAF:00000007","RequestPath":"/api/v1/auth/register","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:08:49 INF] Email pipeline completed {"SourceContext":"AuthService.Application.Services.EmailService","ActionId":"7f77913b-69ff-44aa-8adf-d83bbe509d75","ActionName":"AuthService.Api.Controllers.AuthController.Register (AuthService.Api)","RequestId":"0HNM0CBLM7SAF:00000007","RequestPath":"/api/v1/auth/register","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:08:49 INF] Email processed {"SourceContext":"AuthService.Application.Services.EmailService","ActionId":"7f77913b-69ff-44aa-8adf-d83bbe509d75","ActionName":"AuthService.Api.Controllers.AuthController.Register (AuthService.Api)","RequestId":"0HNM0CBLM7SAF:00000007","RequestPath":"/api/v1/auth/register","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:08:49 INF] Verification email sent {"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"7f77913b-69ff-44aa-8adf-d83bbe509d75","ActionName":"AuthService.Api.Controllers.AuthController.Register (AuthService.Api)","RequestId":"0HNM0CBLM7SAF:00000007","RequestPath":"/api/v1/auth/register","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:09:18 INF] HTTP OPTIONS /api/v1/auth/verify-email responded 204 in 0.2955 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAF:00000009","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:09:20 INF] Email sent successfully {"SourceContext":"AuthService.Application.Services.EmailService","ActionId":"9c82e663-fcbb-4175-81c5-2d2c2cdebc32","ActionName":"AuthService.Api.Controllers.AuthController.VerifyEmail (AuthService.Api)","RequestId":"0HNM0CBLM7SAF:0000000A","RequestPath":"/api/v1/auth/verify-email","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:09:20 INF] Email pipeline completed {"SourceContext":"AuthService.Application.Services.EmailService","ActionId":"9c82e663-fcbb-4175-81c5-2d2c2cdebc32","ActionName":"AuthService.Api.Controllers.AuthController.VerifyEmail (AuthService.Api)","RequestId":"0HNM0CBLM7SAF:0000000A","RequestPath":"/api/v1/auth/verify-email","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:09:20 INF] Email processed {"SourceContext":"AuthService.Application.Services.EmailService","ActionId":"9c82e663-fcbb-4175-81c5-2d2c2cdebc32","ActionName":"AuthService.Api.Controllers.AuthController.VerifyEmail (AuthService.Api)","RequestId":"0HNM0CBLM7SAF:0000000A","RequestPath":"/api/v1/auth/verify-email","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:09:20 INF] Email verified successfully for user fpaiz {"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"9c82e663-fcbb-4175-81c5-2d2c2cdebc32","ActionName":"AuthService.Api.Controllers.AuthController.VerifyEmail (AuthService.Api)","RequestId":"0HNM0CBLM7SAF:0000000A","RequestPath":"/api/v1/auth/verify-email","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:09:20 INF] HTTP POST /api/v1/auth/verify-email responded 200 in 1612.7462 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAF:0000000A","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:09:26 INF] HTTP OPTIONS /api/v1/auth/forgot-password responded 204 in 0.3208 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAF:0000000B","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:09:28 INF] Email sent successfully {"SourceContext":"AuthService.Application.Services.EmailService","ActionId":"1aaeb762-dd42-4d97-8946-a78df01d8ced","ActionName":"AuthService.Api.Controllers.AuthController.ForgotPassword (AuthService.Api)","RequestId":"0HNM0CBLM7SAF:0000000C","RequestPath":"/api/v1/auth/forgot-password","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:09:29 INF] Email pipeline completed {"SourceContext":"AuthService.Application.Services.EmailService","ActionId":"1aaeb762-dd42-4d97-8946-a78df01d8ced","ActionName":"AuthService.Api.Controllers.AuthController.ForgotPassword (AuthService.Api)","RequestId":"0HNM0CBLM7SAF:0000000C","RequestPath":"/api/v1/auth/forgot-password","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:09:29 INF] Email processed {"SourceContext":"AuthService.Application.Services.EmailService","ActionId":"1aaeb762-dd42-4d97-8946-a78df01d8ced","ActionName":"AuthService.Api.Controllers.AuthController.ForgotPassword (AuthService.Api)","RequestId":"0HNM0CBLM7SAF:0000000C","RequestPath":"/api/v1/auth/forgot-password","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:09:29 INF] Password reset email sent to stev.paiz07@gmail.com {"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"1aaeb762-dd42-4d97-8946-a78df01d8ced","ActionName":"AuthService.Api.Controllers.AuthController.ForgotPassword (AuthService.Api)","RequestId":"0HNM0CBLM7SAF:0000000C","RequestPath":"/api/v1/auth/forgot-password","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:09:29 INF] HTTP POST /api/v1/auth/forgot-password responded 200 in 2624.1666 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAF:0000000C","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:09:54 INF] HTTP OPTIONS /api/v1/auth/reset-password responded 204 in 0.1676 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAF:0000000D","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:09:54 INF] Password reset successfully for user fpaiz {"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"56c0c757-52df-4410-9f57-c81692c217fa","ActionName":"AuthService.Api.Controllers.AuthController.ResetPassword (AuthService.Api)","RequestId":"0HNM0CBLM7SAF:0000000E","RequestPath":"/api/v1/auth/reset-password","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:09:54 INF] HTTP POST /api/v1/auth/reset-password responded 200 in 202.7711 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAF:0000000E","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:10:06 INF] User login succeeded {"EventId":{"Id":1002,"Name":"LogUserLoggedIn"},"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"e91a5a68-41fd-4e5d-8e90-bc20dfc613ec","ActionName":"AuthService.Api.Controllers.AuthController.Login (AuthService.Api)","RequestId":"0HNM0CBLM7SAF:0000000F","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:10:06 INF] HTTP POST /api/v1/auth/login responded 200 in 136.5480 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAF:0000000F","ConnectionId":"0HNM0CBLM7SAF"}
+[2026-06-01 23:15:20 INF] User login succeeded {"EventId":{"Id":1002,"Name":"LogUserLoggedIn"},"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"e91a5a68-41fd-4e5d-8e90-bc20dfc613ec","ActionName":"AuthService.Api.Controllers.AuthController.Login (AuthService.Api)","RequestId":"0HNM0CBLM7SAG:00000001","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNM0CBLM7SAG"}
+[2026-06-01 23:15:20 INF] HTTP POST /api/v1/auth/login responded 200 in 210.2241 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAG:00000001","ConnectionId":"0HNM0CBLM7SAG"}
+[2026-06-01 23:15:22 INF] HTTP GET /api/v1/auth/users responded 200 in 14.4604 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAG:00000002","ConnectionId":"0HNM0CBLM7SAG"}
+[2026-06-01 23:15:27 INF] HTTP OPTIONS /api/v1/users/usr_qwRu5rdeXDRF/role responded 204 in 0.3552 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAG:00000003","ConnectionId":"0HNM0CBLM7SAG"}
+[2026-06-01 23:15:27 INF] HTTP PUT /api/v1/users/usr_qwRu5rdeXDRF/role responded 200 in 82.0004 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAG:00000004","ConnectionId":"0HNM0CBLM7SAG"}
+[2026-06-01 23:31:21 INF] HTTP OPTIONS /api/v1/auth/users responded 204 in 0.7942 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAH:00000001","ConnectionId":"0HNM0CBLM7SAH"}
+[2026-06-01 23:31:22 INF] HTTP GET /api/v1/auth/users responded 401 in 70.2029 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAH:00000002","ConnectionId":"0HNM0CBLM7SAH"}
+[2026-06-01 23:31:22 INF] HTTP OPTIONS /api/v1/auth/refresh responded 204 in 0.0787 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAH:00000003","ConnectionId":"0HNM0CBLM7SAH"}
+[2026-06-01 23:31:22 INF] HTTP POST /api/v1/auth/refresh responded 200 in 168.7835 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAH:00000004","ConnectionId":"0HNM0CBLM7SAH"}
+[2026-06-01 23:31:22 INF] HTTP GET /api/v1/auth/users responded 200 in 6.5184 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAH:00000005","ConnectionId":"0HNM0CBLM7SAH"}
+[2026-06-01 23:31:22 INF] HTTP GET /api/v1/auth/users responded 200 in 11.8863 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAH:00000006","ConnectionId":"0HNM0CBLM7SAH"}
+[2026-06-01 23:31:23 INF] HTTP GET /api/v1/auth/users responded 200 in 11.5289 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAH:00000007","ConnectionId":"0HNM0CBLM7SAH"}
+[2026-06-01 23:31:23 INF] HTTP GET /api/v1/auth/users responded 200 in 7.3646 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAH:00000008","ConnectionId":"0HNM0CBLM7SAH"}
+[2026-06-01 23:31:24 INF] HTTP GET /api/v1/auth/users responded 429 in 6.9284 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0CBLM7SAH:00000009","ConnectionId":"0HNM0CBLM7SAH"}
+[2026-06-01 23:31:47 INF] Checking database connection... {"SourceContext":"Program"}
+[2026-06-01 23:31:49 INF] Database ready. Running seed data... {"SourceContext":"Program"}
+[2026-06-01 23:31:50 INF] Database initialization completed successfully {"SourceContext":"Program"}
+[2026-06-01 23:31:50 INF] AuthService API is running at http://localhost:5156. Health endpoint: http://localhost:5156/health {"SourceContext":"Program"}
+[2026-06-01 23:31:51 INF] HTTP GET /api/v1/auth/users responded 200 in 619.4150 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D0VPQC75:00000001","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:32:15 INF] HTTP OPTIONS /api/v1/auth/login responded 204 in 2.7775 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D0VPQC75:00000002","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:32:15 WRN] Failed login attempt {"EventId":{"Id":1003,"Name":"LogFailedLoginAttempt"},"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"2f711f46-a485-402c-b01c-5c88b89eecb0","ActionName":"AuthService.Api.Controllers.AuthController.Login (AuthService.Api)","RequestId":"0HNM0D0VPQC75:00000003","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:32:15 ERR] An unhandled exception occurred {"SourceContext":"AuthService.Api.Middlewares.GlobalExceptionMiddleware","RequestId":"0HNM0D0VPQC75:00000003","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNM0D0VPQC75"}
+System.UnauthorizedAccessException: Invalid credentials
+   at AuthService.Application.Services.AuthService.LoginAsync(LoginDto loginDto) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Application\Services\AuthService.cs:line 193
+   at AuthService.Api.Controllers.AuthController.Login(LoginDto loginDto) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Api\Controllers\AuthController.cs:line 118
+   at lambda_method350(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at AuthService.Api.Middlewares.GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Api\Middlewares\GlobalExceptionMiddleware.cs:line 18
+[2026-06-01 23:32:15 INF] HTTP POST /api/v1/auth/login responded 401 in 466.5918 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D0VPQC75:00000003","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:32:15 INF] HTTP POST /api/v1/auth/refresh responded 200 in 220.2931 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D0VPQC75:00000004","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:32:16 WRN] Failed login attempt {"EventId":{"Id":1003,"Name":"LogFailedLoginAttempt"},"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"2f711f46-a485-402c-b01c-5c88b89eecb0","ActionName":"AuthService.Api.Controllers.AuthController.Login (AuthService.Api)","RequestId":"0HNM0D0VPQC75:00000005","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:32:16 ERR] An unhandled exception occurred {"SourceContext":"AuthService.Api.Middlewares.GlobalExceptionMiddleware","RequestId":"0HNM0D0VPQC75:00000005","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNM0D0VPQC75"}
+System.UnauthorizedAccessException: Invalid credentials
+   at AuthService.Application.Services.AuthService.LoginAsync(LoginDto loginDto) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Application\Services\AuthService.cs:line 193
+   at AuthService.Api.Controllers.AuthController.Login(LoginDto loginDto) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Api\Controllers\AuthController.cs:line 118
+   at lambda_method350(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at AuthService.Api.Middlewares.GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Api\Middlewares\GlobalExceptionMiddleware.cs:line 18
+[2026-06-01 23:32:16 INF] HTTP POST /api/v1/auth/login responded 401 in 321.9231 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D0VPQC75:00000005","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:32:23 INF] HTTP OPTIONS /api/v1/auth/forgot-password responded 204 in 0.4403 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D0VPQC75:00000006","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:32:24 INF] Email sent successfully {"SourceContext":"AuthService.Application.Services.EmailService","ActionId":"92d6f083-b567-471f-b6a4-734b86b4e031","ActionName":"AuthService.Api.Controllers.AuthController.ForgotPassword (AuthService.Api)","RequestId":"0HNM0D0VPQC75:00000007","RequestPath":"/api/v1/auth/forgot-password","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:32:24 INF] Email pipeline completed {"SourceContext":"AuthService.Application.Services.EmailService","ActionId":"92d6f083-b567-471f-b6a4-734b86b4e031","ActionName":"AuthService.Api.Controllers.AuthController.ForgotPassword (AuthService.Api)","RequestId":"0HNM0D0VPQC75:00000007","RequestPath":"/api/v1/auth/forgot-password","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:32:24 INF] Email processed {"SourceContext":"AuthService.Application.Services.EmailService","ActionId":"92d6f083-b567-471f-b6a4-734b86b4e031","ActionName":"AuthService.Api.Controllers.AuthController.ForgotPassword (AuthService.Api)","RequestId":"0HNM0D0VPQC75:00000007","RequestPath":"/api/v1/auth/forgot-password","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:32:24 INF] Password reset email sent to stev.paiz07@gmail.com {"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"92d6f083-b567-471f-b6a4-734b86b4e031","ActionName":"AuthService.Api.Controllers.AuthController.ForgotPassword (AuthService.Api)","RequestId":"0HNM0D0VPQC75:00000007","RequestPath":"/api/v1/auth/forgot-password","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:32:24 INF] HTTP POST /api/v1/auth/forgot-password responded 200 in 1642.3752 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D0VPQC75:00000007","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:33:04 INF] HTTP OPTIONS /api/v1/auth/reset-password responded 204 in 0.1781 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D0VPQC75:00000008","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:33:04 INF] HTTP POST /api/v1/auth/reset-password responded 200 in 88.8930 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D0VPQC75:00000009","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:33:18 WRN] Failed login attempt {"EventId":{"Id":1003,"Name":"LogFailedLoginAttempt"},"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"2f711f46-a485-402c-b01c-5c88b89eecb0","ActionName":"AuthService.Api.Controllers.AuthController.Login (AuthService.Api)","RequestId":"0HNM0D0VPQC75:0000000A","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:33:18 ERR] An unhandled exception occurred {"SourceContext":"AuthService.Api.Middlewares.GlobalExceptionMiddleware","RequestId":"0HNM0D0VPQC75:0000000A","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNM0D0VPQC75"}
+System.UnauthorizedAccessException: Invalid credentials
+   at AuthService.Application.Services.AuthService.LoginAsync(LoginDto loginDto) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Application\Services\AuthService.cs:line 193
+   at AuthService.Api.Controllers.AuthController.Login(LoginDto loginDto) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Api\Controllers\AuthController.cs:line 118
+   at lambda_method350(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at AuthService.Api.Middlewares.GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Api\Middlewares\GlobalExceptionMiddleware.cs:line 18
+[2026-06-01 23:33:18 INF] HTTP POST /api/v1/auth/login responded 401 in 323.4168 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D0VPQC75:0000000A","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:33:18 INF] HTTP POST /api/v1/auth/refresh responded 200 in 18.3433 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D0VPQC75:0000000B","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:33:18 WRN] Failed login attempt {"EventId":{"Id":1003,"Name":"LogFailedLoginAttempt"},"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"2f711f46-a485-402c-b01c-5c88b89eecb0","ActionName":"AuthService.Api.Controllers.AuthController.Login (AuthService.Api)","RequestId":"0HNM0D0VPQC75:0000000C","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:33:18 ERR] An unhandled exception occurred {"SourceContext":"AuthService.Api.Middlewares.GlobalExceptionMiddleware","RequestId":"0HNM0D0VPQC75:0000000C","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNM0D0VPQC75"}
+System.UnauthorizedAccessException: Invalid credentials
+   at AuthService.Application.Services.AuthService.LoginAsync(LoginDto loginDto) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Application\Services\AuthService.cs:line 193
+   at AuthService.Api.Controllers.AuthController.Login(LoginDto loginDto) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Api\Controllers\AuthController.cs:line 118
+   at lambda_method350(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at AuthService.Api.Middlewares.GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Api\Middlewares\GlobalExceptionMiddleware.cs:line 18
+[2026-06-01 23:33:18 INF] HTTP POST /api/v1/auth/login responded 401 in 123.4216 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D0VPQC75:0000000C","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:33:19 WRN] Failed login attempt {"EventId":{"Id":1003,"Name":"LogFailedLoginAttempt"},"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"2f711f46-a485-402c-b01c-5c88b89eecb0","ActionName":"AuthService.Api.Controllers.AuthController.Login (AuthService.Api)","RequestId":"0HNM0D0VPQC75:0000000D","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:33:19 ERR] An unhandled exception occurred {"SourceContext":"AuthService.Api.Middlewares.GlobalExceptionMiddleware","RequestId":"0HNM0D0VPQC75:0000000D","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNM0D0VPQC75"}
+System.UnauthorizedAccessException: Invalid credentials
+   at AuthService.Application.Services.AuthService.LoginAsync(LoginDto loginDto) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Application\Services\AuthService.cs:line 193
+   at AuthService.Api.Controllers.AuthController.Login(LoginDto loginDto) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Api\Controllers\AuthController.cs:line 118
+   at lambda_method350(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at AuthService.Api.Middlewares.GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Api\Middlewares\GlobalExceptionMiddleware.cs:line 18
+[2026-06-01 23:33:19 INF] HTTP POST /api/v1/auth/login responded 401 in 144.2610 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D0VPQC75:0000000D","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:33:19 INF] HTTP POST /api/v1/auth/refresh responded 200 in 15.1142 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D0VPQC75:0000000E","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:33:20 WRN] Failed login attempt {"EventId":{"Id":1003,"Name":"LogFailedLoginAttempt"},"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"2f711f46-a485-402c-b01c-5c88b89eecb0","ActionName":"AuthService.Api.Controllers.AuthController.Login (AuthService.Api)","RequestId":"0HNM0D0VPQC75:0000000F","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:33:20 ERR] An unhandled exception occurred {"SourceContext":"AuthService.Api.Middlewares.GlobalExceptionMiddleware","RequestId":"0HNM0D0VPQC75:0000000F","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNM0D0VPQC75"}
+System.UnauthorizedAccessException: Invalid credentials
+   at AuthService.Application.Services.AuthService.LoginAsync(LoginDto loginDto) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Application\Services\AuthService.cs:line 193
+   at AuthService.Api.Controllers.AuthController.Login(LoginDto loginDto) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Api\Controllers\AuthController.cs:line 118
+   at lambda_method350(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.RateLimiting.RateLimitingMiddleware.InvokeInternal(HttpContext context, EnableRateLimitingAttribute enableRateLimitingAttribute)
+   at AuthService.Api.Middlewares.GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in C:\pma laboratorio\PMA-Laboratorio-2\auth-service\src\AuthService.Api\Middlewares\GlobalExceptionMiddleware.cs:line 18
+[2026-06-01 23:33:20 INF] HTTP POST /api/v1/auth/login responded 401 in 142.4596 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D0VPQC75:0000000F","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:33:23 INF] HTTP POST /api/v1/auth/login responded 429 in 2.3844 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D0VPQC75:00000010","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:33:27 INF] HTTP POST /api/v1/auth/forgot-password responded 429 in 0.4374 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D0VPQC75:00000011","ConnectionId":"0HNM0D0VPQC75"}
+[2026-06-01 23:33:44 INF] Checking database connection... {"SourceContext":"Program"}
+[2026-06-01 23:33:45 INF] Database ready. Running seed data... {"SourceContext":"Program"}
+[2026-06-01 23:33:45 INF] Database initialization completed successfully {"SourceContext":"Program"}
+[2026-06-01 23:33:45 INF] AuthService API is running at http://localhost:5156. Health endpoint: http://localhost:5156/health {"SourceContext":"Program"}
+[2026-06-01 23:34:03 INF] Email sent successfully {"SourceContext":"AuthService.Application.Services.EmailService","ActionId":"a0f7fbbc-7b03-437f-b662-268511db383d","ActionName":"AuthService.Api.Controllers.AuthController.ForgotPassword (AuthService.Api)","RequestId":"0HNM0D26FM75Q:00000001","RequestPath":"/api/v1/auth/forgot-password","ConnectionId":"0HNM0D26FM75Q"}
+[2026-06-01 23:34:03 INF] Email pipeline completed {"SourceContext":"AuthService.Application.Services.EmailService","ActionId":"a0f7fbbc-7b03-437f-b662-268511db383d","ActionName":"AuthService.Api.Controllers.AuthController.ForgotPassword (AuthService.Api)","RequestId":"0HNM0D26FM75Q:00000001","RequestPath":"/api/v1/auth/forgot-password","ConnectionId":"0HNM0D26FM75Q"}
+[2026-06-01 23:34:03 INF] Email processed {"SourceContext":"AuthService.Application.Services.EmailService","ActionId":"a0f7fbbc-7b03-437f-b662-268511db383d","ActionName":"AuthService.Api.Controllers.AuthController.ForgotPassword (AuthService.Api)","RequestId":"0HNM0D26FM75Q:00000001","RequestPath":"/api/v1/auth/forgot-password","ConnectionId":"0HNM0D26FM75Q"}
+[2026-06-01 23:34:03 INF] Password reset email sent to stev.paiz07@gmail.com {"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"a0f7fbbc-7b03-437f-b662-268511db383d","ActionName":"AuthService.Api.Controllers.AuthController.ForgotPassword (AuthService.Api)","RequestId":"0HNM0D26FM75Q:00000001","RequestPath":"/api/v1/auth/forgot-password","ConnectionId":"0HNM0D26FM75Q"}
+[2026-06-01 23:34:03 INF] HTTP POST /api/v1/auth/forgot-password responded 200 in 2401.5376 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D26FM75Q:00000001","ConnectionId":"0HNM0D26FM75Q"}
+[2026-06-01 23:34:25 INF] Password reset successfully for user fpaiz {"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"35014b75-38d3-4320-93ef-e7df5e09f854","ActionName":"AuthService.Api.Controllers.AuthController.ResetPassword (AuthService.Api)","RequestId":"0HNM0D26FM75Q:00000002","RequestPath":"/api/v1/auth/reset-password","ConnectionId":"0HNM0D26FM75Q"}
+[2026-06-01 23:34:25 INF] HTTP POST /api/v1/auth/reset-password responded 200 in 454.0509 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D26FM75Q:00000002","ConnectionId":"0HNM0D26FM75Q"}
+[2026-06-01 23:34:40 INF] User login succeeded {"EventId":{"Id":1002,"Name":"LogUserLoggedIn"},"SourceContext":"AuthService.Application.Services.AuthService","ActionId":"5dbc665f-77d3-4436-a117-eb2aedeee6fe","ActionName":"AuthService.Api.Controllers.AuthController.Login (AuthService.Api)","RequestId":"0HNM0D26FM75Q:00000003","RequestPath":"/api/v1/auth/login","ConnectionId":"0HNM0D26FM75Q"}
+[2026-06-01 23:34:40 INF] HTTP POST /api/v1/auth/login responded 200 in 535.2505 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D26FM75Q:00000003","ConnectionId":"0HNM0D26FM75Q"}
+[2026-06-01 23:34:48 INF] HTTP GET /api/v1/auth/users responded 200 in 78.8854 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D26FM75Q:00000004","ConnectionId":"0HNM0D26FM75Q"}
+[2026-06-01 23:36:45 INF] HTTP GET /api/v1/auth/users responded 200 in 26.5882 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D26FM75Q:00000005","ConnectionId":"0HNM0D26FM75Q"}
+[2026-06-01 23:39:16 INF] HTTP GET /api/v1/auth/users responded 200 in 49.9955 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D26FM75R:00000001","ConnectionId":"0HNM0D26FM75R"}
+[2026-06-01 23:39:18 INF] HTTP GET /api/v1/auth/users responded 200 in 18.9511 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D26FM75R:00000002","ConnectionId":"0HNM0D26FM75R"}
+[2026-06-01 23:39:18 INF] HTTP GET /api/v1/auth/users responded 200 in 22.7515 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D26FM75R:00000003","ConnectionId":"0HNM0D26FM75R"}
+[2026-06-01 23:39:30 INF] Checking database connection... {"SourceContext":"Program"}
+[2026-06-01 23:39:31 INF] Database ready. Running seed data... {"SourceContext":"Program"}
+[2026-06-01 23:39:31 INF] Database initialization completed successfully {"SourceContext":"Program"}
+[2026-06-01 23:39:31 INF] AuthService API is running at http://localhost:5156. Health endpoint: http://localhost:5156/health {"SourceContext":"Program"}
+[2026-06-01 23:39:51 INF] HTTP GET /api/v1/auth/users responded 200 in 510.6310 ms {"SourceContext":"Serilog.AspNetCore.RequestLoggingMiddleware","RequestId":"0HNM0D5ETS57H:00000001","ConnectionId":"0HNM0D5ETS57H"}
